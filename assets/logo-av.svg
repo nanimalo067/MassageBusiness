@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">AV</title>
+  <circle cx="20" cy="20" r="20" fill="#111111"/>
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7">
+    <path d="M8.5 28.5 15 11l6.5 17.5M11.2 21.3h7.6"/>
+    <path d="M19 11 25.5 28.5 32 11"/>
+  </g>
+</svg>
